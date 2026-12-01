@@ -1,7 +1,4 @@
-팀명 # 01:43 AM — LOVE ARCHIVE
-
-팀명
-: 143
+팀명 #01:43 AM — LOVE ARCHIVE
 
 팀원
 - 팀장: 주철현

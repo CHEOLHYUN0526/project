@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>01:43 AM — Love Archive</title><link rel="stylesheet" href="style.css"></head><body><header><nav><span>LOVE ARCHIVE®</span><span>VOL. 01 — 003 TRACKS</span></nav><div class="hero"><small>A COLLECTION OF FEELINGS</small><h1>Love,<br><em>after midnight.</em></h1><p>쉽게 설명할 수 없는 감정들을 음악으로 기록하다.</p><time>01:43 AM</time></div></header><main><!-- 각 section에서 곡 정보와 감상을 수정할 수 있습니다. -->
+<section class="track"><img src="song1.jpeg" alt="WISH YOU 행복 앨범 이미지"><div><small>01 / NARRATIVE</small><h2>WISH YOU 행복</h2><h3>ycs &amp; sn7</h3><p>앨범 전체에 담긴 음악적 서사를 이해하고 들었을 때 더욱 깊은 여운을 느낄 수 있는 곡이다. 비트와 멜로디가 앨범의 정서적 흐름과 자연스럽게 어우러지며, 아티스트가 전달하고자 하는 감정을 고스란히 느낄 수 있다는 점에서 인상 깊다.</p><iframe title="WISH YOU 행복" data-video="qjRJ4WQLo1A" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=qjRJ4WQLo1A">YouTube에서 듣기 ↗</a></div></section>
+<section class="track"><img src="song2.jpeg" alt="Seoul City 앨범 이미지"><div><small>02 / RESONANCE</small><h2>Seoul City</h2><h3>JENNIE</h3><p>Seoul과 Soul의 발음적 유사성을 활용한 언어유희가 인상적인 곡이다. 서울이라는 공간적 이미지와 내면의 감정을 연결하는 표현 방식이 곡의 서정성과 깊이를 더하며, 음악에 담긴 정서에 더욱 몰입하게 한다.</p><iframe title="Seoul City" data-video="Ao2GsXHMD_4" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Ao2GsXHMD_4">YouTube에서 듣기 ↗</a></div></section>
+<section class="track"><img src="song3.jpeg" alt="Why U 앨범 이미지"><div><small>03 / AFFECTION</small><h2>Why U</h2><h3>Gist</h3><p>트렌디한 비트와 중독성 있는 멜로디가 조화를 이루어 반복해서 들어도 질리지 않는 곡이다. 리듬과 멜로디 위에 가사가 자연스럽게 녹아들어 있으며, 서툰 사랑에서 비롯되는 복합적인 감정을 섬세하게 표현했다는 점에서 매력적이다.</p><iframe title="Why U" data-video="6j_QIauNsCo" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=6j_QIauNsCo">YouTube에서 듣기 ↗</a></div></section>
+</main><footer>END OF SIDE A — SOME FEELINGS STAY.</footer><script>
+
+document.querySelectorAll('iframe[data-video]').forEach(frame=>{
+ if(location.protocol==='file:'){
+ const link=document.createElement('a');link.className='local-video';link.href='https://www.youtube.com/watch?v='+frame.dataset.video;link.target='_blank';link.rel='noopener noreferrer';link.textContent='▶  YouTube에서 영상 재생';frame.replaceWith(link);
+ }else{frame.src='https://www.youtube.com/embed/'+frame.dataset.video;}
+});
+</script></body></html>
